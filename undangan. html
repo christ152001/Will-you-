@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Undangan Spesial</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #fff0f5;
+            text-align: center;
+            padding: 50px 20px;
+            margin: 0;
+        }
+        .container {
+            background-color: white;
+            padding: 40px 30px;
+            border-radius: 25px;
+            box-shadow: 0px 15px 30px rgba(255, 182, 193, 0.4);
+            display: inline-block;
+            max-width: 400px;
+            width: 100%;
+            border: 2px solid #ffb6c1;
+        }
+        h1 {
+            color: #ff69b4;
+            font-size: 22px;
+            line-height: 1.5;
+            margin-bottom: 30px;
+        }
+        .gif-container img {
+            width: 160px;
+            margin-bottom: 10px;
+        }
+        .btn-group {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            margin-top: 20px;
+        }
+        button {
+            padding: 14px 28px;
+            font-size: 16px;
+            font-weight: bold;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0px 5px 10px rgba(0,0,0,0.1);
+        }
+        #btnMau {
+            background-color: #ff69b4;
+            color: white;
+            transform: scale(1.1); /* Membuat tombol mau sedikit lebih besar */
+        }
+        #btnMau:hover {
+            background-color: #ff1493;
+            transform: scale(1.15);
+        }
+        #btnGak {
+            background-color: #e0e0e0;
+            color: #757575;
+        }
+        #btnGak:hover {
+            background-color: #d6d6d6;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="gif-container">
+        <!-- Animasi kelinci lucu membawa hati -->
+        <img src="https://giphy.com" alt="Cute Animation">
+    </div>
+    
+    <!-- Kata-kata undangan sesuai permintaan Anda -->
+    <h1>Apakah kamu mau menyediakan waktu kamu hari ini untuk keluar bersama aku?</h1>
+
+    <div class="btn-group">
+        <button id="btnMau" onclick="terimaUndangan()">Mau Banget!</button>
+        <button id="btnGak" onclick="tolakUndangan()">Gak Mau</button>
+    </div>
+</div>
+
+<script>
+    // Respon jika memilih "Mau Banget!"
+    function terimaUndangan() {
+        alert('Terima kasih manusia kesayangan aku❤');
+        
+        // Opsional: Ganti nomor di bawah ini jika ingin langsung terhubung ke WhatsApp Anda
+        window.location.href = "https://wa.me❤️";
+    }
+
+    // Respon jika memilih "Gak Mau"
+    function tolakUndangan() {
+        alert('Baiklah, aku tidak akan memaksa kamu, semoga hari kamu menyenangkan.');
+    }
+</script>
+
+</body>
+</html>
